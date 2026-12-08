@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDULEB</title>
+    <!-- FEVICON -->
+    <link rel="icon" type="image/png" href="Assets/fevicon.png">
+    
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- ICON LOGO LINK -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+ <!-- CSS LINK -->
+  <link rel="stylesheet" href="cssfolder/contact.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+     <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="Assets/logo.png" alt="Eduleblogo">
+            </a>
+            <!-- HAMBURGER CHECKBOX -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hambarger">
+            ☰
+        </label>
+<!-- NAVBAR START -->
+            <div class="nav-links">
+             <a href="index.html">Home</a>
+             <a href="about.html">About</a>
+             <a href="course.html">Course</a>
+             <a href="price plan.html">Pricing Plan</a>
+             <a href="blog.html">Blog</a>
+             <a href="faq.html">FAQ</a>
+             <a href="contact.html">Contact</a>
+            </div>
+            <div class="sign-button">
+                <a href="#" class="sign-in">Sign In</a>
+                <a href="#" class="sign-up">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+     <section class="contact-hero">
+    <div class="contact-hero-content">
+        <h1>Get In Touch</h1>
+
+        <div class="contact-page">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Contact</span>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT INFORMATION SECTION -->
+<section class="contact-info-section">
+    <div class="contact-info-container">
+        <!-- LOCATION -->
+        <div class="contact-info-card location-card">
+            <i class="fa-regular fa-map"></i>
+            <h2>Our Location</h2>
+            <p>
+                3481 Melrose Place, Beverly Hills
+                <br>
+                CA 90210
+            </p>
+        </div>
+        <!-- TELEPHONE -->
+        <div class="contact-info-card telephone-card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h2>Telephone</h2>
+            <p>
+                (+1) 517 397 7100
+                <br>
+                (+1) 411 315 8138
+            </p>
+        </div>
+        <!-- EMAIL -->
+        <div class="contact-info-card email-card">
+            <i class="fa-regular fa-envelope"></i>
+            <h2>Send Email</h2>
+            <p>
+                Info@example.com
+                <br>
+                admin@example.com
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT FORM AND MAP SECTION -->
+<section class="contact-form-section">
+    <div class="contact-form-container">
+
+        <!-- LEFT SIDE FORM -->
+        <div class="contact-form-left">
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Your Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <div class="form-button">
+                    <button type="submit">Send Message</button>
+                </div>
+            </form>
+        </div>
+        <!-- RIGHT SIDE MAP -->
+        <div class="contact-map">
+            <iframe
+                src="https://www.google.com/maps?q=New%20York%20City&output=embed"
+                width="100%"
+                height="600"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section">
+    <div class="footer-container">
+        <!-- COLUMN 1: LOGO -->
+        <div class="footer-column footer-about">
+
+            <a href="index.html" class="footer-logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Eduleb</span>
+            </a>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Fusce vitae risus nec dui
+                venenatis dignissim.
+            </p>
+            <div class="footer-social">
+                <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- COLUMN 2: ABOUT -->
+        <div class="footer-column">
+            <h3>About Eduleb</h3>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="#">Instructor Registration</a></li>
+                <li><a href="#">Become A Teacher</a></li>
+                <li><a href="instructor.html">All Instructors</a></li>
+                <li><a href="#">Asked Question</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <!-- COLUMN 3: COURSES -->
+        <div class="footer-column">
+
+            <h3>Popular Course</h3>
+            <ul>
+                <li><a href="courses.html">Development</a></li>
+                <li><a href="courses.html">Arts &amp; Design</a></li>
+                <li><a href="courses.html">Visual Design</a></li>
+                <li><a href="courses.html">Graphic Design</a></li>
+                <li><a href="courses.html">Code Inspection</a></li>
+                <li><a href="courses.html">Digital Marketing</a></li>
+            </ul>
+        </div>
+        <!-- COLUMN 4: CONTACT -->
+        <div class="footer-column footer-contact">
+            <h3>Contact Info</h3>
+            <div class="footer-contact-item">
+                <i class="fa-regular fa-map"></i>
+                <p>2570 Quadra Street Victoria Road,<br>
+                   New York, Canada</p>
+            </div>
+            <div class="footer-contact-item">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <p>+88 457 845 695</p>
+            </div>
+            <div class="footer-contact-item">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <a href="#">Contact Whatsapp</a>
+            </div>
+            <div class="footer-contact-item">
+                <i class="fa-regular fa-envelope"></i>
+                <p>example@yourmail.com</p>
+            </div>
+        </div>
+        <!-- COLUMN 5: DOWNLOAD APP -->
+        <div class="footer-column footer-download">
+            <h3>Download App</h3>
+            <p>
+                Download our app from app store and google play store.
+            </p>
+            <a href="#" class="app-download google-play">
+                <i class="fa-brands fa-google-play"></i>
+                <span>
+                    <small>Download on</small>
+                    Google Play
+                </span>
+            </a>
+            <a href="#" class="app-download app-store">
+                <i class="fa-brands fa-apple"></i>
+                <span>
+                    <small>Download on</small>
+                    App Store
+                </span>
+            </a>
+        </div>
+    </div>
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2024. All Rights Reserved by
+            <strong>Bestwpware</strong> • Distributed by
+            <strong>ThemeWagon</strong>
+        </p>
+    </div>
+</footer>
+
+<!-- ARROW BUTTON -->
+<button id="scrollToTop" title="Go to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+    <script src="javascriptfolder/contact.js"></script>
+</body>
+</html>

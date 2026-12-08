@@ -1,0 +1,854 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDULEB - Course Details</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="Assets/fevicon.png">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="cssfolder/course details.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="Assets/logo.png" alt="Eduleblogo">
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="hambarger">
+                ☰
+            </label>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="course.html">Course</a>
+                <a href="price plan.html">Pricing Plan</a>
+                <a href="blog.html">Blog</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="sign-button">
+                <a href="#" class="sign-in">Sign In</a>
+                <a href="#" class="sign-up">Sign Up</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="about-hero">
+
+        <div class="about-hero-content">
+
+            <h1>Course Details</h1>
+
+            <div class="about-page">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Course Details</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COURSE DETAILS SECTION -->
+    <section class="course-details-section">
+        <div class="course-details-container">
+            <!-- LEFT SIDE: COURSE CONTENT -->
+            <div class="course-main-content">
+                <!-- COURSE IMAGE -->
+                <div class="course-main-image">
+                    <img
+                        id="course-image"
+                        src="Assets/coursedetails.jpg"
+                        alt="Course Image">
+
+                </div>
+
+                <!-- COURSE TITLE -->
+                <h1 class="course-main-title" id="course-title">
+                    Professional Ceramic Moulding for Beginners
+                </h1>
+
+                <!-- COURSE META -->
+                <div class="course-meta">
+                    <span>Course Details</span>
+                     <span> 📅 <span id="course-date">10 Oct 2024</span></span>
+                    <span>🕒 <span id="course-duration-meta">7 days</span></span>
+                </div>
+                <!-- COURSE DESCRIPTION -->
+                <div class="course-description">
+
+                    <p id="course-description">
+                        Learn the fundamentals of web development using HTML, CSS, and JavaScript. 
+                        Understand how websites are structured, designed, and made interactive. 
+                        Explore responsive design techniques to create websites for different devices. 
+                        Build a strong foundation through practical website development.
+                    </p>
+                </div>
+                <!-- COURSE TABS SECTION -->
+                <div class="course-tabs-section">
+                    <!-- TAB BUTTONS -->
+                    <div class="course-tab-buttons">
+
+                        <button
+                            type="button"
+                            class="course-tab active"
+                            data-tab="overview">
+                            OVERVIEW
+                        </button>
+
+                        <button
+                            type="button"
+                            class="course-tab"
+                            data-tab="curriculum">
+                            CURRICULUM
+                        </button>
+
+                        <button
+                            type="button"
+                            class="course-tab"
+                            data-tab="instructor">
+                            INSTRUCTOR
+                        </button>
+
+                        <button
+                            type="button"
+                            class="course-tab"
+                            data-tab="reviews">
+                            REVIEWS
+                        </button>
+
+                    </div>
+
+
+                    <!-- TAB CONTENT -->
+                    <div class="course-tab-content">
+                        <!-- OVERVIEW TAB -->
+                        <div id="overview" class="tab-panel active">
+
+
+                            <!-- OVERVIEW FIRST PARAGRAPH -->
+                            <div id="course-overview">
+
+                                <h2>Course Overview</h2>
+
+                                <p>
+                                This course provides a complete introduction to modern web development using HTML, CSS, and JavaScript. 
+                                You will learn how to create website structures, design attractive layouts, and add interactive features. 
+                                Explore responsive web design to make websites work smoothly on different screen sizes. 
+                                Through practical examples and hands-on projects, you will understand how real-world websites are developed. 
+                                By the end of this course, you will have the basic skills needed to build your own responsive websites.
+                                </p>
+
+                            </div>
+                            <!-- COURSE VIDEO -->
+                            <div
+                                class="course-video"
+                                id="course-video-container">
+                                <a
+                                    id="course-video-link"
+                                    href="https://youtu.be/a_iQb1lnAEQ?si=yTXiIR5KISqJRhx9"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    <img
+                                        id="course-video-thumbnail"
+                                        src="Assets/coursedetails.jpg"
+                                        alt="Course Video">
+                                    <span class="play-button">▶</span>
+                                </a>
+                            </div>
+
+
+                            <!-- OVERVIEW SECOND PARAGRAPH -->
+                            <div id="course-overview-after-video">
+
+                                <p>
+                                    You will also learn how to organize your code and follow simple development practices. 
+                                    Each topic is explained step by step, making it easier for beginners to understand.
+                                    You can apply the concepts through small website-building tasks and improve your problem-solving skills.
+                                </p>
+
+                            </div>
+
+
+                            <!-- OVERVIEW ACTION BUTTONS -->
+                            <div class="course-action-area">
+
+                                <div class="course-action-buttons">
+
+                                    <a href="#enroll" class="enroll-now-btn">
+                                        ENROLL NOW <span>›</span>
+                                    </a>
+
+                                    <a
+                                        href="#membership"
+                                        class="get-membership-btn">
+                                        GET MEMBERSHIP
+                                    </a>
+                                </div>
+                                <div class="course-social-links">
+                                    <a href="#" aria-label="Facebook">f</a>
+                                    <a href="#" aria-label="Twitter">♥</a>
+                                    <a href="#" aria-label="Instagram">◎</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- CURRICULUM TAB -->
+                        <div id="curriculum" class="tab-panel">
+                            <!-- CURRICULUM PARAGRAPHS -->
+                            <div id="course-curriculum">
+                                <h2>Course Curriculum</h2>
+
+                                <p>
+                                This course is designed to help learners develop useful knowledge and practical skills in their chosen subject. 
+                                It covers important concepts through simple explanations and easy-to-understand lessons. 
+                                Each topic is organized step by step to make learning clear and effective. <br>
+
+                                Learners can explore new ideas, improve their understanding, and apply what they learn through practical activities. 
+                                This course is suitable for beginners who want to build a strong foundation and gain confidence in the subject. <br>
+
+                                Throughout the course, learners will explore useful techniques, practical examples, and real-world applications. 
+                                These learning activities help connect theoretical knowledge with practical understanding. 
+                                Learners can also improve their problem-solving and creative thinking skills. <br>
+
+                                By completing this course, learners can strengthen their understanding and gain confidence in the subject. 
+                                The knowledge gained can be useful for personal growth, further learning, and future career opportunities. 
+                                Start learning today and take a step towards achieving your goals.
+                                </p>
+
+                            </div>
+
+
+                            <!-- CURRICULUM ACTION BUTTONS -->
+                            <div class="course-action-area">
+                                <div class="course-action-buttons">
+                                    <a href="#enroll" class="enroll-now-btn">
+                                        ENROLL NOW <span>›</span>
+                                    </a>
+                                    <a
+                                        href="#membership"
+                                        class="get-membership-btn">
+                                        GET MEMBERSHIP
+                                    </a>
+                                </div>
+
+                                <div class="course-social-links">
+
+                                    <a href="#" aria-label="Facebook">f</a>
+                                    <a href="#" aria-label="Twitter">♥</a>
+                                    <a href="#" aria-label="Instagram">◎</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- INSTRUCTOR TAB -->
+                        <div class="tab-panel" id="instructor">
+                            <h2>Course Instructor</h2>
+                            <div class="instructor-details">
+                                <img
+                                    src="Assets/courseinstructor.png"
+                                    alt="Course Instructor">
+
+                                <div class="instructor-info">
+
+                                    <h3>Course Instructor</h3>
+
+                                    <p>
+                                        Professional Course Instructor
+                                    </p>
+
+                                    <p>
+                                        Learn through practical lessons
+                                        and step-by-step guidance.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- REVIEWS TAB -->
+                        <div class="tab-panel" id="reviews">
+                            <!-- REVIEW 1 -->
+                            <div class="review-item">
+
+                                <img
+                                    src="Assets/coursereview1.png"
+                                    alt="Student">
+
+                                <div class="review-info">
+
+                                    <h3>Student Review</h3>
+
+                                    <div class="review-stars">
+                                        ★★★★★
+                                    </div>
+
+                                    <p>
+                                        Great learning experience.
+                                        The lessons were easy to understand.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- REVIEW 2 -->
+                            <div class="review-item">
+                                <img
+                                    src="Assets/coursereview2.png"
+                                    alt="Student">
+
+                                <div class="review-info">
+
+                                    <h3>Harry Johnson</h3>
+
+                                    <div class="review-stars">
+                                        ★★★★★
+                                    </div>
+
+                                    <p>
+                                        The course was helpful and
+                                        easy to follow.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- ADD A REVIEW -->
+                            <div class="add-review">
+
+                                <h2>Add A Review</h2>
+
+                                <form action="#" method="post">
+
+                                    <div class="review-form-top">
+
+                                        <input
+                                            type="text"
+                                            name="fullname"
+                                            placeholder="Full Name"
+                                            required>
+
+                                        <input
+                                            type="email"
+                                            name="email"
+                                            placeholder="Email Address"
+                                            required>
+
+
+                                        <div class="rating-select">
+
+                                            <span>Your Rating :</span>
+
+                                            <div class="rating-stars">
+
+                                                <input
+                                                    type="radio"
+                                                    name="rating"
+                                                    id="star5"
+                                                    value="5">
+                                                <label for="star5">★</label>
+
+                                                <input
+                                                    type="radio"
+                                                    name="rating"
+                                                    id="star4"
+                                                    value="4">
+                                                <label for="star4">★</label>
+
+                                                <input
+                                                    type="radio"
+                                                    name="rating"
+                                                    id="star3"
+                                                    value="3">
+                                                <label for="star3">★</label>
+
+                                                <input
+                                                    type="radio"
+                                                    name="rating"
+                                                    id="star2"
+                                                    value="2">
+                                                <label for="star2">★</label>
+
+                                                <input
+                                                    type="radio"
+                                                    name="rating"
+                                                    id="star1"
+                                                    value="1">
+                                                <label for="star1">★</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <textarea
+                                        name="message"
+                                        placeholder="Type Here Message"
+                                        required></textarea>
+                                    <button
+                                        type="submit"
+                                        class="submit-review-btn">
+                                        SUBMIT REVIEW
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- RIGHT SIDE: SIDEBAR -->
+            <aside class="course-sidebar">
+                <!-- COURSE FEATURES -->
+                <div class="course-features">
+
+                    <h2 class="course-features-title">
+                        Course features
+                    </h2>
+
+                    <div class="course-feature-list">
+
+
+                        <!-- COURSE DURATION -->
+                        <div class="course-feature-item">
+
+                            <div class="feature-name">
+
+                                <i class="fa-regular fa-calendar-days"></i>
+
+                                <span>Course duration</span>
+
+                            </div>
+
+                            <span
+                                class="feature-value"
+                                id="course-duration">
+                                -
+                            </span>
+
+                        </div>
+
+
+                        <!-- TOTAL LECTURES -->
+                        <div class="course-feature-item">
+
+                            <div class="feature-name">
+
+                                <i class="fa-solid fa-user"></i>
+
+                                <span>Total Lectures</span>
+
+                            </div>
+
+                            <span
+                                class="feature-value"
+                                id="course-lessons">
+                                -
+                            </span>
+
+                        </div>
+
+
+                        <!-- TOTAL STUDENTS -->
+                        <div class="course-feature-item">
+
+                            <div class="feature-name">
+
+                                <i class="fa-solid fa-user"></i>
+
+                                <span>Total Students</span>
+
+                            </div>
+
+                            <span class="feature-value">
+                                1000
+                            </span>
+
+                        </div>
+
+
+                        <!-- CERTIFICATION -->
+                        <div class="course-feature-item">
+
+                            <div class="feature-name">
+
+                                <i class="fa-solid fa-trophy"></i>
+
+                                <span>Certification</span>
+
+                            </div>
+
+                            <span class="feature-value">
+                                YES
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COURSE PRICE -->
+                <div class="course-prices">
+
+                    <h2 id="course-price">
+                        Price - Loading...
+                    </h2>
+
+                </div>
+
+
+                <!-- REGISTER BUTTON -->
+                <a href="#enroll" class="course-register-btn">
+                    Register Today
+                </a>
+
+
+                <!-- RELATED COURSES -->
+                <div class="related-course">
+
+                    <h2 class="related-course-title">
+                        Related Course
+                    </h2>
+
+
+                    <!-- COURSE 1 -->
+                    <div class="related-course-card">
+
+                        <div class="related-course-image">
+
+                            <img
+                                src="Assets/abouttestimonal.png"
+                                alt="UI UX Design Course">
+
+                        </div>
+
+                        <div class="related-course-info">
+
+                            <div class="related-course-rating">
+                                <span>★ ★ ★ ★ ★</span>
+                            </div>
+
+                            <h3>UI/UX Design and Development</h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COURSE 2 -->
+                    <div class="related-course-card">
+
+                        <div class="related-course-image">
+
+                            <img
+                                src="Assets/reviewlogo.png"
+                                alt="Web Development Course">
+
+                        </div>
+
+                        <div class="related-course-info">
+
+                            <div class="related-course-rating">
+                                <span>★ ★ ★ ★ ★</span>
+                            </div>
+
+                            <h3>Web Development for Beginners</h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COURSE 3 -->
+                    <div class="related-course-card">
+
+                        <div class="related-course-image">
+
+                            <img
+                                src="Assets/reviewlogo3.png"
+                                alt="Graphic Design Course">
+
+                        </div>
+
+                        <div class="related-course-info">
+
+                            <div class="related-course-rating">
+                                <span>★ ★ ★ ★ ★</span>
+                            </div>
+
+                            <h3>Graphic Design Masterclass</h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CATEGORIES -->
+                <div class="course-categories">
+
+                    <h2>CATEGORIES</h2>
+
+                    <div class="category-list">
+
+                        <a href="#">Education <sup>11</sup></a>
+                        <a href="#">AI Content <sup>44</sup></a>
+                        <a href="#">New Course <sup>33</sup></a>
+                        <a href="#">Marketing <sup>14</sup></a>
+                        <a href="#">Software <sup>21</sup></a>
+                        <a href="#">Design <sup>01</sup></a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOLLOW US -->
+                <div class="course-follow-us">
+
+                    <h2>FOLLOW US</h2>
+
+                    <div class="follow-social-list">
+
+                        <a href="#" class="follow-facebook">
+                            <span>f</span>
+                            <span>150K Likes</span>
+                        </a>
+
+                        <a href="#" class="follow-twitter">
+                            <span>♥</span>
+                            <span>138K Followers</span>
+                        </a>
+
+                        <a href="#" class="follow-youtube">
+                            <span>▶</span>
+                            <span>90K Subscribers</span>
+                        </a>
+
+                        <a href="#" class="follow-pinterest">
+                            <span>p</span>
+                            <span>350K Followers</span>
+                        </a>
+
+                        <a href="#" class="follow-tumblr">
+                            <span>t</span>
+                            <span>901 Followers</span>
+                        </a>
+
+                        <a href="#" class="follow-rss">
+                            <span>◔</span>
+                            <span>411 Followers</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+
+        <div class="footer-container">
+
+
+            <!-- COLUMN 1: LOGO -->
+            <div class="footer-column footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>Eduleb</span>
+                </a>
+
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. Fusce vitae risus nec dui
+                    venenatis dignissim.
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="#" aria-label="X">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLUMN 2: ABOUT -->
+            <div class="footer-column">
+
+                <h3>About Eduleb</h3>
+
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Instructor Registration</a></li>
+                    <li><a href="#">Become A Teacher</a></li>
+                    <li><a href="instructor.html">All Instructors</a></li>
+                    <li><a href="#">Asked Question</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 3: COURSES -->
+            <div class="footer-column">
+
+                <h3>Popular Course</h3>
+
+                <ul>
+                    <li><a href="course.html">Development</a></li>
+                    <li><a href="course.html">Arts &amp; Design</a></li>
+                    <li><a href="course.html">Visual Design</a></li>
+                    <li><a href="course.html">Graphic Design</a></li>
+                    <li><a href="course.html">Code Inspection</a></li>
+                    <li><a href="course.html">Digital Marketing</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 4: CONTACT -->
+            <div class="footer-column footer-contact">
+
+                <h3>Contact Info</h3>
+
+                <div class="footer-contact-item">
+
+                    <i class="fa-regular fa-map"></i>
+
+                    <p>
+                        2570 Quadra Street Victoria Road,<br>
+                        New York, Canada
+                    </p>
+
+                </div>
+
+                <div class="footer-contact-item">
+
+                    <i class="fa-solid fa-mobile-screen"></i>
+
+                    <p>+88 457 845 695</p>
+
+                </div>
+
+                <div class="footer-contact-item">
+
+                    <i class="fa-solid fa-mobile-screen"></i>
+
+                    <a href="#">Contact Whatsapp</a>
+
+                </div>
+
+                <div class="footer-contact-item">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <p>example@yourmail.com</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLUMN 5: DOWNLOAD APP -->
+            <div class="footer-column footer-download">
+
+                <h3>Download App</h3>
+
+                <p>
+                    Download our app from app store and google play store.
+                </p>
+
+                <a href="#" class="app-download google-play">
+
+                    <i class="fa-brands fa-google-play"></i>
+
+                    <span>
+                        <small>Download on</small>
+                        Google Play
+                    </span>
+
+                </a>
+
+                <a href="#" class="app-download app-store">
+
+                    <i class="fa-brands fa-apple"></i>
+
+                    <span>
+                        <small>Download on</small>
+                        App Store
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2024. All Rights Reserved by
+                <strong>Bestwpware</strong> • Distributed by
+                <strong>ThemeWagon</strong>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollToTop" title="Go to Top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="javascriptfolder/course details.js"></script>
+
+</body>
+</html>
