@@ -1,0 +1,244 @@
+
+[
+  {
+    "id": 1,
+    "title": "Complete Web Development Bootcamp",
+    "category": "Development",
+    "image": "Assets/courseimages/1.web boot.webp",
+    "lessons": 32,
+    "duration": "2 Hrs 32 Min",
+    "price": 1499,
+    "description": "Learn HTML, CSS, JavaScript and build responsive websites from scratch."
+  },
+  {
+    "id": 2,
+    "title": "Advanced Android & Kotlin Development",
+    "category": "Development",
+    "image": "Assets/courseimages/2.androide.png",
+    "lessons": 41,
+    "duration": "3 Hrs 32 Min",
+    "price": 1999,
+    "description": "Learn Android app development using Kotlin and modern tools."
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Design Masterclass",
+    "category": "UI/UX",
+    "image": "Assets/courseimages/3.uxui.avif",
+    "lessons": 28,
+    "duration": "2 Hrs 45 Min",
+    "price": 1299,
+    "description": "Explore user interface design, user experience and prototyping."
+  },
+  {
+    "id": 4,
+    "title": "Digital Marketing Complete Course",
+    "category": "Marketing",
+    "image": "Assets/courseimages/4.marketing.jpg",
+    "lessons": 35,
+    "duration": "3 Hrs 15 Min",
+    "price": 999,
+    "description": "Learn SEO, social media marketing, content strategy and advertising."
+  },
+  {
+    "id": 5,
+    "title": "Complete Data Science & Python",
+    "category": "Data Science",
+    "image": "Assets/courseimages/5.data.avif",
+    "lessons": 45,
+    "duration": "4 Hrs 20 Min",
+    "price": 2499,
+    "description": "Learn Python, data analysis, visualization and machine learning basics."
+  },
+  {
+    "id": 6,
+    "title": "Graphic Design with Adobe Tools",
+    "category": "Design",
+    "image": "Assets/courseimages/6.design.avif",
+    "lessons": 30,
+    "duration": "2 Hrs 50 Min",
+    "price": 1199,
+    "description": "Create professional designs using popular graphic design tools."
+  },
+  {
+    "id": 7,
+    "title": "Photography for Beginners",
+    "category": "Photography",
+    "image": "Assets/courseimages/7.photo.avif",
+    "lessons": 22,
+    "duration": "2 Hrs 10 Min",
+    "price": 799,
+    "description": "Understand camera settings, composition, lighting and photography."
+  },
+  {
+    "id": 8,
+    "title": "Artificial Intelligence Fundamentals",
+    "category": "Technology",
+    "image": "Assets/courseimages/8.ai.png",
+    "lessons": 38,
+    "duration": "3 Hrs 40 Min",
+    "price": 1799,
+    "description": "Explore artificial intelligence concepts and practical applications."
+  },
+  {
+    "id": 9,
+    "title": "Python Programming Masterclass",
+    "category": "Programming",
+    "image": "Assets/courseimages/9.python.webp",
+    "lessons": 40,
+    "duration": "3 Hrs 30 Min",
+    "price": 1499,
+    "description": "Learn Python programming from beginner to intermediate level."
+  },
+  {
+    "id": 10,
+    "title": "Cloud Computing with AWS",
+    "category": "Technology",
+    "image": "Assets/courseimages/10.cloud.avif",
+    "lessons": 34,
+    "duration": "3 Hrs 05 Min",
+    "price": 2199,
+    "description": "Understand cloud computing, AWS services and cloud deployment."
+  },
+  {
+    "id": 11,
+    "title": "Video Editing & Motion Graphics",
+    "category": "Creative Design",
+    "image": "Assets/courseimages/11.video edit.avif",
+    "lessons": 27,
+    "duration": "2 Hrs 55 Min",
+    "price": 1299,
+    "description": "Learn video editing techniques, transitions and motion graphics."
+  },
+  {
+    "id": 12,
+    "title": "Business Management Essentials",
+    "category": "Business",
+    "image": "Assets/courseimages/12.bussiness.webp",
+    "lessons": 25,
+    "duration": "2 Hrs 20 Min",
+    "price": 999,
+    "description": "Build knowledge in business planning, management and leadership."
+  },
+  {
+    "id": 13,
+    "title": "Complete Java Programming",
+    "category": "Programming",
+    "image": "Assets/courseimages/13.java.png",
+    "lessons": 36,
+    "duration": "3 Hrs 25 Min",
+    "price": 1599,
+    "description": "Learn Java fundamentals, object-oriented programming and projects."
+  },
+  {
+    "id": 14,
+    "title": "3D Animation & Visual Design",
+    "category": "3D Design",
+    "image": "Assets/courseimages/14.3d anime.avif",
+    "lessons": 31,
+    "duration": "3 Hrs 10 Min",
+    "price": 1899,
+    "description": "Explore 3D modelling, animation and visual design techniques."
+  },
+  {
+    "id": 15,
+    "title": "Cyber Security Fundamentals",
+    "category": "Cyber Security",
+    "image": "Assets/courseimages/15.cyber.avif",
+    "lessons": 29,
+    "duration": "2 Hrs 40 Min",
+    "price": 1999,
+    "description": "Learn online safety, security principles and defensive practices."
+  },
+  {
+    "id": 16,
+    "title": "Financial Planning & Accounting",
+    "category": "Finance",
+    "image": "Assets/courseimages/16.finance.avif",
+    "lessons": 24,
+    "duration": "2 Hrs 15 Min",
+    "price": 899,
+    "description": "Understand budgeting, accounting and financial planning basics."
+  },
+  {
+    "id": 17,
+    "title": "Content Writing & Storytelling",
+    "category": "Content",
+    "image": "Assets/courseimages/17.content.avif",
+    "lessons": 20,
+    "duration": "1 Hr 55 Min",
+    "price": 699,
+    "description": "Improve writing skills and learn engaging content creation."
+  },
+  {
+    "id": 18,
+    "title": "Interior Design Fundamentals",
+    "category": "Design",
+    "image": "Assets/courseimages/18.innerdesign.avif",
+    "lessons": 26,
+    "duration": "2 Hrs 35 Min",
+    "price": 1399,
+    "description": "Learn space planning, colour combinations and interior design."
+  },
+  {
+    "id": 19,
+    "title": "Machine Learning with Python",
+    "category": "Data Science",
+    "image": "Assets/courseimages/19.machine.avif",
+    "lessons": 42,
+    "duration": "4 Hrs 10 Min",
+    "price": 2499,
+    "description": "Discover machine learning concepts and Python-based projects."
+  },
+  {
+    "id": 20,
+    "title": "English Communication Skills",
+    "category": "Language",
+    "image": "Assets/courseimages/20.english.avif",
+    "lessons": 18,
+    "duration": "1 Hr 45 Min",
+    "price": 599,
+    "description": "Improve spoken English, vocabulary and communication skills."
+  },
+  {
+    "id": 21,
+    "title": "Digital Illustration Masterclass",
+    "category": "Art & Design",
+    "image": "Assets/courseimages/21.digital illustor.avif",
+    "lessons": 23,
+    "duration": "2 Hrs 25 Min",
+    "price": 1099,
+    "description": "Learn digital drawing, illustration and creative techniques."
+  },
+  {
+    "id": 22,
+    "title": "React JS Frontend Development",
+    "category": "Development",
+    "image": "Assets/courseimages/22.react.avif",
+    "lessons": 37,
+    "duration": "3 Hrs 35 Min",
+    "price": 1799,
+    "description": "Build modern interactive web applications using React."
+  },
+  {
+    "id": 23,
+    "title": "Social Media Content Creation",
+    "category": "Marketing",
+    "image": "Assets/courseimages/23.social.avif",
+    "lessons": 21,
+    "duration": "2 Hrs 05 Min",
+    "price": 799,
+    "description": "Learn social media content planning, creation and branding."
+  },
+  
+  {
+    "id": 24,
+    "title": "Full Stack Web Development",
+    "category": "Development",
+    "image": "Assets/courseimages/24.fullstack.avif",
+    "lessons": 50,
+    "duration": "5 Hrs 15 Min",
+    "price": 2999,
+    "description": "Learn frontend, backend, databases and full-stack development."
+  }
+]

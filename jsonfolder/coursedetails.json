@@ -1,0 +1,244 @@
+
+[
+  {
+    "id": 1,
+    "title": "Complete Web Development Bootcamp",
+    "category": "Development",
+    "image": "Assets/courseimages/1.web boot.webp",
+    "lessons": 32,
+    "duration": "2 Hrs 32 Min",
+    "price": 1499,
+    "description": "Learn HTML, CSS and JavaScript from the basics. Explore website structure, responsive layouts, styling techniques and interactive features. Build practical web projects and develop the skills needed to create modern websites." 
+  },
+  {
+    "id": 2,
+    "title": "Advanced Android & Kotlin Development",
+    "category": "Development",
+    "image": "Assets/courseimages/2.androide.png",
+    "lessons": 41,
+    "duration": "3 Hrs 32 Min",
+    "price": 1999,
+    "description": "Learn Android application development using Kotlin and modern development tools. Explore Android Studio, app layouts, navigation and user interface design. Build practical mobile applications and understand how Android apps work."
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Design Masterclass",
+    "category": "UI/UX",
+    "image": "Assets/courseimages/3.uxui.avif",
+    "lessons": 28,
+    "duration": "2 Hrs 45 Min",
+    "price": 1299,
+    "description": "Explore the fundamentals of UI and UX design. Learn user research, wireframing, prototyping, colour theory and layout principles. Create attractive and user-friendly digital experiences using modern design tools."
+  },
+  {
+    "id": 4,
+    "title": "Digital Marketing Complete Course",
+    "category": "Marketing",
+    "image": "Assets/courseimages/4.marketing.jpg",
+    "lessons": 35,
+    "duration": "3 Hrs 15 Min",
+    "price": 999,
+    "description": "Discover digital marketing strategies for promoting products and services online. Learn SEO, social media marketing, content planning and online advertising. Understand how to reach audiences and build effective marketing campaigns."
+  },
+  {
+    "id": 5,
+    "title": "Complete Data Science & Python",
+    "category": "Data Science",
+    "image": "Assets/courseimages/5.data.avif",
+    "lessons": 45,
+    "duration": "4 Hrs 20 Min",
+    "price": 2499,
+    "description": "Learn Python programming and essential data science concepts. Explore data collection, cleaning, analysis and visualization techniques. Understand machine learning basics and work with practical examples to develop useful data skills."
+  },
+  {
+    "id": 6,
+    "title": "Graphic Design with Adobe Tools",
+    "category": "Design",
+    "image": "Assets/courseimages/6.design.avif",
+    "lessons": 30,
+    "duration": "2 Hrs 50 Min",
+    "price": 1199,
+    "description": "Discover graphic design principles using popular Adobe creative tools. Learn colour combinations, typography, image editing and visual composition. Create attractive posters, logos and professional designs through practical projects."
+  },
+  {
+    "id": 7,
+    "title": "Photography for Beginners",
+    "category": "Photography",
+    "image": "Assets/courseimages/7.photo.avif",
+    "lessons": 22,
+    "duration": "2 Hrs 10 Min",
+    "price": 799,
+    "description": "Learn the fundamentals of photography and camera operation. Explore lighting, composition, exposure and camera settings. Practise capturing different subjects and understand how to create clear and meaningful photographs."
+  },
+  {
+    "id": 8,
+    "title": "Artificial Intelligence Fundamentals",
+    "category": "Technology",
+    "image": "Assets/courseimages/8.ai.png",
+    "lessons": 38,
+    "duration": "3 Hrs 40 Min",
+    "price": 1799,
+    "description": "Explore artificial intelligence and understand how intelligent systems work. Learn about machine learning, neural networks and real-world AI applications. Discover how AI technologies are used in different industries and everyday life."
+  },
+  {
+    "id": 9,
+    "title": "Python Programming Masterclass",
+    "category": "Programming",
+    "image": "Assets/courseimages/9.python.webp",
+    "lessons": 40,
+    "duration": "3 Hrs 30 Min",
+    "price": 1499,
+    "description": "Start learning Python programming from the fundamentals. Understand variables, data types, loops, functions and object-oriented concepts. Practise writing programs and build small projects to improve your coding skills."
+  },
+  {
+    "id": 10,
+    "title": "Cloud Computing with AWS",
+    "category": "Technology",
+    "image": "Assets/courseimages/10.cloud.avif",
+    "lessons": 34,
+    "duration": "3 Hrs 05 Min",
+    "price": 2199,
+    "description":  "Understand cloud computing and explore the services offered by Amazon Web Services. Learn about cloud storage, computing, databases and deployment concepts. Discover how businesses use AWS to manage modern applications."
+  },
+  {
+    "id": 11,
+    "title": "Video Editing & Motion Graphics",
+    "category": "Creative Design",
+    "image": "Assets/courseimages/11.video edit.avif",
+    "lessons": 27,
+    "duration": "2 Hrs 55 Min",
+    "price": 1299,
+    "description": "Learn video editing techniques and creative production skills. Explore editing tools, transitions, audio adjustments and motion graphics. Create engaging video content and understand the process of producing polished videos."
+  },
+  {
+    "id": 12,
+    "title": "Business Management Essentials",
+    "category": "Business",
+    "image": "Assets/courseimages/12.bussiness.webp",
+    "lessons": 25,
+    "duration": "2 Hrs 20 Min",
+    "price": 999,
+    "description": "Understand the essential principles of business management and administration. Learn planning, organising, leadership, decision-making and teamwork. Develop practical knowledge to understand business operations and effective management strategies."
+  },
+  {
+    "id": 13,
+    "title": "Complete Java Programming",
+    "category": "Programming",
+    "image": "Assets/courseimages/13.java.png",
+    "lessons": 36,
+    "duration": "3 Hrs 25 Min",
+    "price": 1599,
+    "description": "Learn Java programming from basic concepts to object-oriented development. Explore variables, classes, objects, methods and inheritance. Practise coding exercises and build simple Java projects to strengthen your programming knowledge."
+  },
+  {
+    "id": 14,
+    "title": "3D Animation & Visual Design",
+    "category": "3D Design",
+    "image": "Assets/courseimages/14.3d anime.avif",
+    "lessons": 31,
+    "duration": "3 Hrs 10 Min",
+    "price": 1899,
+    "description": "Explore the creative world of 3D modelling and animation. Learn object modelling, materials, lighting, rendering and animation principles. Develop visual design skills and create your own 3D scenes and projects."
+  },
+  {
+    "id": 15,
+    "title": "Cyber Security Fundamentals",
+    "category": "Cyber Security",
+    "image": "Assets/courseimages/15.cyber.avif",
+    "lessons": 29,
+    "duration": "2 Hrs 40 Min",
+    "price": 1999,
+    "description":  "Understand the fundamentals of cybersecurity and digital safety. Learn about common online threats, security principles, passwords and data protection. Explore defensive practices that help keep devices and information secure."
+  },
+  {
+    "id": 16,
+    "title": "Financial Planning & Accounting",
+    "category": "Finance",
+    "image": "Assets/courseimages/16.finance.avif",
+    "lessons": 24,
+    "duration": "2 Hrs 15 Min",
+    "price": 899,
+    "description": "Learn the basics of financial planning, budgeting and accounting. Understand income, expenses, financial records and basic accounting principles. Develop practical knowledge to organise finances and make informed financial decisions."
+  },
+  {
+    "id": 17,
+    "title": "Content Writing & Storytelling",
+    "category": "Content",
+    "image": "Assets/courseimages/17.content.avif",
+    "lessons": 20,
+    "duration": "1 Hr 55 Min",
+    "price": 699,
+    "description":"Improve your writing skills through content writing and storytelling techniques. Learn how to organise ideas, create engaging articles and write clear content. Practise different writing styles for digital platforms and audiences."
+  },
+  {
+    "id": 18,
+    "title": "Interior Design Fundamentals",
+    "category": "Design",
+    "image": "Assets/courseimages/18.innerdesign.avif",
+    "lessons": 26,
+    "duration": "2 Hrs 35 Min",
+    "price": 1399,
+    "description": "Explore the fundamentals of interior design and space planning. Learn colour combinations, furniture arrangement, lighting and design principles. Understand how to create functional and attractive spaces for different environments."
+  },
+  {
+    "id": 19,
+    "title": "Machine Learning with Python",
+    "category": "Data Science",
+    "image": "Assets/courseimages/19.machine.avif",
+    "lessons": 42,
+    "duration": "4 Hrs 10 Min",
+    "price": 2499,
+    "description": "Discover machine learning concepts using Python programming. Learn about datasets, model training, prediction and basic algorithms. Explore practical examples and understand how computers identify patterns and make data-based predictions."
+  },
+  {
+    "id": 20,
+    "title": "English Communication Skills",
+    "category": "Language",
+    "image": "Assets/courseimages/20.english.avif",
+    "lessons": 18,
+    "duration": "1 Hr 45 Min",
+    "price": 599,
+    "description": "Improve your English speaking and communication abilities through practical learning. Develop vocabulary, pronunciation, grammar and listening skills. Practise everyday conversations and build confidence in expressing your ideas clearly."
+  },
+  {
+    "id": 21,
+    "title": "Digital Illustration Masterclass",
+    "category": "Art & Design",
+    "image": "Assets/courseimages/21.digital illustor.avif",
+    "lessons": 23,
+    "duration": "2 Hrs 25 Min",
+    "price": 1099,
+    "description": "Explore digital illustration and creative drawing techniques. Learn digital brushes, colours, shapes, layers and composition. Practise creating original artwork and develop your illustration skills using digital design tools."
+  },
+  {
+    "id": 22,
+    "title": "React JS Frontend Development",
+    "category": "Development",
+    "image": "Assets/courseimages/22.react.avif",
+    "lessons": 37,
+    "duration": "3 Hrs 35 Min",
+    "price": 1799,
+    "description": "Learn modern frontend development using React JS. Explore components, props, state, hooks and event handling. Build interactive user interfaces and understand how to develop responsive web applications with React."
+  },
+  {
+    "id": 23,
+    "title": "Social Media Content Creation",
+    "category": "Marketing",
+    "image": "Assets/courseimages/23.social.avif",
+    "lessons": 21,
+    "duration": "2 Hrs 05 Min",
+    "price": 799,
+    "description": "Learn how to plan and create engaging social media content. Explore content ideas, visual design, captions, branding and publishing strategies. Understand how to create consistent content for different social media platforms."
+  },
+  
+  {
+    "id": 24,
+    "title": "Full Stack Web Development",
+    "category": "Development",
+    "image": "Assets/courseimages/24.fullstack.avif",
+    "lessons": 50,
+    "duration": "5 Hrs 15 Min",
+    "price": 2999,
+    "description": "Learn full stack web development from frontend to backend. Explore HTML, CSS, JavaScript, server-side programming and databases. Build complete web applications and understand how different technologies work together."
+  }
+]
